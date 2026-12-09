@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>secret_vault</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <strong>secret_vault</strong>
+  <nav hidden>
+    <button data-view="panel">Panel</button>
+    <button data-view="secrets">Secretos</button>
+    <button data-view="personal">Personal</button>
+    <button data-view="apps">Apps</button>
+    <button data-view="policies">Políticas</button>
+    <button data-view="governance">Gobernanza</button>
+    <button data-view="audit">Registro</button>
+  </nav>
+  <span class="grow"></span>
+  <button id="backup" hidden>Copia ahora</button>
+  <button id="logout" hidden>Salir</button>
+</header>
+<p id="message" role="status" hidden></p>
+<main id="main"></main>
+<script src="/app.js"></script>
+</body>
+</html>

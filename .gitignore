@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+# Los datos viven en ~/.secretvault, pero por si acaso
+*.db
+*.db-*
+*.key
+.env
+*.env
+.env.*
+clients/
+backups/
+runtime/
+# Inventario propio de credenciales: describe tu equipo, no se publica
+docs/CATALOGO.md
+docs/privado/
