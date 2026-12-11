@@ -1,7 +1,6 @@
 # Roles, permisos y etiquetas
 
-Estado: la parte 1 está hecha; la parte 2 (usuarios de la web con roles) está **aplazada a propósito**, porque el uso
-previsto hoy es de una sola persona en su propio equipo.
+Estado: la parte 1 está hecha; la parte 2 (usuarios de la web con roles) es un diseño sin implementar.
 
 ## Parte 1 — apps: etiquetas y políticas (hecho)
 
@@ -46,9 +45,9 @@ La web escucha **solo en `127.0.0.1`** y rechaza cabeceras `Host` ajenas. Una te
 
 1. **Usa este mismo PC** (otra sesión de Windows o la misma): funciona tal cual, pero comparte máquina con el
    almacén. DPAPI protege la clave por usuario de Windows, no frente a quien tenga acceso físico.
-2. **Entra desde otro dispositivo de la red de casa**: hay que publicarlo detrás de un proxy con TLS y certificado
+2. **Entra desde otro dispositivo de la red local**: hay que publicarlo detrás de un proxy con TLS y certificado
    de cliente, añadir ese nombre de host a los permitidos y mantener la contraseña propia del
    vault encima. Es más superficie de ataque.
-3. **Desde fuera de casa**: no se recomienda sin una capa delante (VPN o similar) y habría que revisar todo.
+3. **Desde fuera de la red local**: no se recomienda sin una capa delante (VPN o similar) y habría que revisar todo.
 
 Cada opción cambia lo que hay que construir y qué riesgos se aceptan.

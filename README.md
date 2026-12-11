@@ -180,7 +180,7 @@ No sirve (todavía) para el comando `vault` oficial ni para otros motores de sec
 - Escucha solo en `127.0.0.1` y rechaza cabeceras `Host` ajenas. No lo expongas a la red.
 - La auditoría va encadenada con HMAC: detecta cambios, no el recorte de las últimas entradas.
 - **No protege contra un programa que se ejecute con tu usuario de Windows** (incluidos agentes de IA):
-  puede usar DPAPI y `svault` igual que tú.
+  puede usar DPAPI y `svault` igual que tú. Detalle y opciones de mejora en [docs/RIESGOS.md](docs/RIESGOS.md).
 
 ## Copias de seguridad
 
